@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "ol": "latest",
-    "ol-mapbox-style": "13.2.0",
+    "ol-mapbox-style": "13.2.1",
     "@swissgeo/coordinates": "1.0.2",
     "proj4": "2.20.2",
     "ol-layerswitcher": "latest",
